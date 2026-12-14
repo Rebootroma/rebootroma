@@ -16,6 +16,8 @@
 
 ### 👋 About
 
+**🚗 Co-Founder & CTO @ [Cruze Maps](https://cruzemaps.com/)**
+
 I'm a **Computer Science student at UTSA** (Data Science concentration, Honors College, GPA 3.83) who likes turning messy real-world data into things that actually run. I'm the **CTO & co-founder of Cruze Maps**, where I build traffic-forecasting models on live highway camera feeds — and I spend my weekends winning hackathons.
 
 - 🧠 Focused on **machine learning, neural networks, and data pipelines**
